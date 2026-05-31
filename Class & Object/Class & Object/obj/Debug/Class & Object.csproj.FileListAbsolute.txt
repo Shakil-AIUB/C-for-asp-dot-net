@@ -1,0 +1,7 @@
+J:\C#\Class & Object\Class & Object\bin\Debug\Class & Object.exe.config
+J:\C#\Class & Object\Class & Object\bin\Debug\Class & Object.exe
+J:\C#\Class & Object\Class & Object\bin\Debug\Class & Object.pdb
+J:\C#\Class & Object\Class & Object\obj\Debug\Class & Object.csproj.AssemblyReference.cache
+J:\C#\Class & Object\Class & Object\obj\Debug\Class & Object.csproj.CoreCompileInputs.cache
+J:\C#\Class & Object\Class & Object\obj\Debug\Class & Object.exe
+J:\C#\Class & Object\Class & Object\obj\Debug\Class & Object.pdb

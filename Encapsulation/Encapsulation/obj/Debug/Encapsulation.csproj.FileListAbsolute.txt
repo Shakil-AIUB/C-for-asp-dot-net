@@ -1,0 +1,7 @@
+J:\C#\Encapsulation\Encapsulation\bin\Debug\Encapsulation.exe.config
+J:\C#\Encapsulation\Encapsulation\bin\Debug\Encapsulation.exe
+J:\C#\Encapsulation\Encapsulation\bin\Debug\Encapsulation.pdb
+J:\C#\Encapsulation\Encapsulation\obj\Debug\Encapsulation.csproj.AssemblyReference.cache
+J:\C#\Encapsulation\Encapsulation\obj\Debug\Encapsulation.csproj.CoreCompileInputs.cache
+J:\C#\Encapsulation\Encapsulation\obj\Debug\Encapsulation.exe
+J:\C#\Encapsulation\Encapsulation\obj\Debug\Encapsulation.pdb

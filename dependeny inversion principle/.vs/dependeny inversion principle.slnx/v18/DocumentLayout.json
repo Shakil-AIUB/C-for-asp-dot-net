@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "J:\\C#\\dependeny inversion principle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6622B045-1A48-5A3B-CE41-63F62937F93D}|dependeny inversion principle\\dependeny inversion principle.csproj|j:\\c#\\dependeny inversion principle\\dependeny inversion principle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6622B045-1A48-5A3B-CE41-63F62937F93D}|dependeny inversion principle\\dependeny inversion principle.csproj|solutionrelative:dependeny inversion principle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "J:\\C#\\dependeny inversion principle\\dependeny inversion principle\\Program.cs",
+              "RelativeDocumentMoniker": "dependeny inversion principle\\Program.cs",
+              "ToolTip": "J:\\C#\\dependeny inversion principle\\dependeny inversion principle\\Program.cs",
+              "RelativeToolTip": "dependeny inversion principle\\Program.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAuwDwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T19:15:18.881Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

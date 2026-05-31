@@ -1,0 +1,7 @@
+J:\C#\Constructors\Constructors\bin\Debug\Constructors.exe.config
+J:\C#\Constructors\Constructors\bin\Debug\Constructors.exe
+J:\C#\Constructors\Constructors\bin\Debug\Constructors.pdb
+J:\C#\Constructors\Constructors\obj\Debug\Constructors.csproj.AssemblyReference.cache
+J:\C#\Constructors\Constructors\obj\Debug\Constructors.csproj.CoreCompileInputs.cache
+J:\C#\Constructors\Constructors\obj\Debug\Constructors.exe
+J:\C#\Constructors\Constructors\obj\Debug\Constructors.pdb

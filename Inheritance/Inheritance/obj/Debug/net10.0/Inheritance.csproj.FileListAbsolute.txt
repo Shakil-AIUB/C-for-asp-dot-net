@@ -1,0 +1,14 @@
+J:\C#\Inheritance\Inheritance\bin\Debug\net10.0\Inheritance.exe
+J:\C#\Inheritance\Inheritance\bin\Debug\net10.0\Inheritance.deps.json
+J:\C#\Inheritance\Inheritance\bin\Debug\net10.0\Inheritance.runtimeconfig.json
+J:\C#\Inheritance\Inheritance\bin\Debug\net10.0\Inheritance.dll
+J:\C#\Inheritance\Inheritance\bin\Debug\net10.0\Inheritance.pdb
+J:\C#\Inheritance\Inheritance\obj\Debug\net10.0\Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+J:\C#\Inheritance\Inheritance\obj\Debug\net10.0\Inheritance.AssemblyInfoInputs.cache
+J:\C#\Inheritance\Inheritance\obj\Debug\net10.0\Inheritance.AssemblyInfo.cs
+J:\C#\Inheritance\Inheritance\obj\Debug\net10.0\Inheritance.csproj.CoreCompileInputs.cache
+J:\C#\Inheritance\Inheritance\obj\Debug\net10.0\Inheritance.dll
+J:\C#\Inheritance\Inheritance\obj\Debug\net10.0\refint\Inheritance.dll
+J:\C#\Inheritance\Inheritance\obj\Debug\net10.0\Inheritance.pdb
+J:\C#\Inheritance\Inheritance\obj\Debug\net10.0\Inheritance.genruntimeconfig.cache
+J:\C#\Inheritance\Inheritance\obj\Debug\net10.0\ref\Inheritance.dll

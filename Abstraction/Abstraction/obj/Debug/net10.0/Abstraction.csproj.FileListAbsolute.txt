@@ -1,0 +1,14 @@
+J:\C#\Abstraction\Abstraction\bin\Debug\net10.0\Abstraction.exe
+J:\C#\Abstraction\Abstraction\bin\Debug\net10.0\Abstraction.deps.json
+J:\C#\Abstraction\Abstraction\bin\Debug\net10.0\Abstraction.runtimeconfig.json
+J:\C#\Abstraction\Abstraction\bin\Debug\net10.0\Abstraction.dll
+J:\C#\Abstraction\Abstraction\bin\Debug\net10.0\Abstraction.pdb
+J:\C#\Abstraction\Abstraction\obj\Debug\net10.0\Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+J:\C#\Abstraction\Abstraction\obj\Debug\net10.0\Abstraction.AssemblyInfoInputs.cache
+J:\C#\Abstraction\Abstraction\obj\Debug\net10.0\Abstraction.AssemblyInfo.cs
+J:\C#\Abstraction\Abstraction\obj\Debug\net10.0\Abstraction.csproj.CoreCompileInputs.cache
+J:\C#\Abstraction\Abstraction\obj\Debug\net10.0\Abstraction.dll
+J:\C#\Abstraction\Abstraction\obj\Debug\net10.0\refint\Abstraction.dll
+J:\C#\Abstraction\Abstraction\obj\Debug\net10.0\Abstraction.pdb
+J:\C#\Abstraction\Abstraction\obj\Debug\net10.0\Abstraction.genruntimeconfig.cache
+J:\C#\Abstraction\Abstraction\obj\Debug\net10.0\ref\Abstraction.dll

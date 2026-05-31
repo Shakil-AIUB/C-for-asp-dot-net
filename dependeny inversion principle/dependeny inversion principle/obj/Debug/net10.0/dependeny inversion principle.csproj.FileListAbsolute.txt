@@ -1,0 +1,14 @@
+J:\C#\dependeny inversion principle\dependeny inversion principle\bin\Debug\net10.0\dependeny inversion principle.exe
+J:\C#\dependeny inversion principle\dependeny inversion principle\bin\Debug\net10.0\dependeny inversion principle.deps.json
+J:\C#\dependeny inversion principle\dependeny inversion principle\bin\Debug\net10.0\dependeny inversion principle.runtimeconfig.json
+J:\C#\dependeny inversion principle\dependeny inversion principle\bin\Debug\net10.0\dependeny inversion principle.dll
+J:\C#\dependeny inversion principle\dependeny inversion principle\bin\Debug\net10.0\dependeny inversion principle.pdb
+J:\C#\dependeny inversion principle\dependeny inversion principle\obj\Debug\net10.0\dependeny inversion principle.GeneratedMSBuildEditorConfig.editorconfig
+J:\C#\dependeny inversion principle\dependeny inversion principle\obj\Debug\net10.0\dependeny inversion principle.AssemblyInfoInputs.cache
+J:\C#\dependeny inversion principle\dependeny inversion principle\obj\Debug\net10.0\dependeny inversion principle.AssemblyInfo.cs
+J:\C#\dependeny inversion principle\dependeny inversion principle\obj\Debug\net10.0\dependeny inversion principle.csproj.CoreCompileInputs.cache
+J:\C#\dependeny inversion principle\dependeny inversion principle\obj\Debug\net10.0\dependeny inversion principle.dll
+J:\C#\dependeny inversion principle\dependeny inversion principle\obj\Debug\net10.0\refint\dependeny inversion principle.dll
+J:\C#\dependeny inversion principle\dependeny inversion principle\obj\Debug\net10.0\dependeny inversion principle.pdb
+J:\C#\dependeny inversion principle\dependeny inversion principle\obj\Debug\net10.0\dependeny inversion principle.genruntimeconfig.cache
+J:\C#\dependeny inversion principle\dependeny inversion principle\obj\Debug\net10.0\ref\dependeny inversion principle.dll
